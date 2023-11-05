@@ -67,7 +67,6 @@ void startLocationService(){
         iosSettings: IOSSettings(
             accuracy: LocationAccuracy.NAVIGATION, distanceFilter: 0),
         androidSettings: AndroidSettings(
-            accuracy: LocationAccuracy.NAVIGATION,
             interval: 5,
             distanceFilter: 0,
             androidNotificationSettings: AndroidNotificationSettings(
