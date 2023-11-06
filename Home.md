@@ -1,1 +1,1 @@
-Welcome to the background_locator_fixed wiki!
+Welcome to the cactus_locator wiki!
